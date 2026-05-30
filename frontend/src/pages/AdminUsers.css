@@ -1,0 +1,113 @@
+/* =========================
+   ADMIN USERS CONTAINER
+========================= */
+.admin-users-container {
+    padding: 40px;
+    background: transparent;
+}
+
+/* =========================
+   TABLE WRAPPER
+========================= */
+.admin-users-container table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+}
+
+/* =========================
+   TABLE HEAD
+========================= */
+.admin-users-container th {
+    padding: 14px;
+    text-align: left;
+    background: rgba(153, 168, 158, 0.25); /* green glass */
+    color: #ecfdf5;
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+/* =========================
+   TABLE BODY
+========================= */
+.admin-users-container td {
+    padding: 14px;
+    color: #e5e7eb;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.9rem;
+}
+
+/* =========================
+   ROW HOVER
+========================= */
+.admin-users-container tbody tr:hover {
+    background: rgba(105, 197, 25, 0.04);
+}
+
+/* =========================
+   ACTION BUTTON
+========================= */
+.delete-btn {
+    background: rgba(220, 38, 38, 0.85);
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    transform: scale(1.05);
+}
+
+/* =========================
+   RESPONSIVE TABLE
+========================= */
+@media (max-width: 768px) {
+    .admin-users-container {
+        padding: 20px;
+    }
+
+    .admin-users-container table,
+    .admin-users-container thead,
+    .admin-users-container tbody,
+    .admin-users-container th,
+    .admin-users-container td,
+    .admin-users-container tr {
+        display: block;
+    }
+
+    .admin-users-container thead {
+        display: none;
+    }
+
+    .admin-users-container tr {
+        margin-bottom: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 14px;
+        padding: 15px;
+        background: rgba(255, 255, 255, 0.03);
+    }
+
+    .admin-users-container td {
+        border: none;
+        padding: 10px 0;
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .admin-users-container td::before {
+        content: attr(data-label);
+        font-weight: 500;
+        color: #94a3b8;
+    }
+}

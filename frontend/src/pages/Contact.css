@@ -1,0 +1,85 @@
+/* Pages/Contact.css */
+
+.main-dashboard-container {
+    padding-top: 110px; /* Essential: Prevents Navbar overlap */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.contact-main-content {
+    width: 100%;
+}
+
+.contact-glass-card {
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 50px;
+    border-radius: 28px;
+    color: white;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.gold-title {
+    color: #FFD700;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.contact-subtitle {
+    text-align: center;
+    color: #cbd5e1;
+    margin-bottom: 35px;
+    font-size: 1.1rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 16px;
+    font-size: 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #FFD700;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.contact-form textarea {
+    height: 150px;
+    resize: none;
+}
+
+.contact-btn {
+    background: #FFD700;
+    color: #000;
+    border: none;
+    padding: 16px;
+    font-size: 1.1rem;
+    font-weight: 800;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.contact-btn:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+}

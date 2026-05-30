@@ -1,0 +1,48 @@
+.homepage-overlay {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 120px 20px 60px 20px;
+}
+
+.content-limit { width: 100%; max-width: 1000px; }
+
+.hero-section { text-align: left; margin-bottom: 50px; }
+.hero-title { font-size: 3.5rem; font-weight: 800; color: #FFD700; margin: 0; letter-spacing: -1px; }
+.hero-subtitle { font-size: 1.2rem; color: #cbd5e1; margin: 10px 0 30px 0; max-width: 600px; line-height: 1.5; }
+.hero-buttons { display: flex; gap: 15px; }
+
+.btn-gold { background-color: #FFD700; color: #000; padding: 12px 28px; border-radius: 12px; font-weight: 700; border: none; cursor: pointer; transition: 0.3s; }
+.btn-outline { background: rgba(255, 255, 255, 0.1); color: #fff; padding: 12px 28px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.2); backdrop-filter: blur(10px); cursor: pointer; }
+
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; margin-bottom: 50px; }
+.mini-glass-card { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 24px; padding: 25px; text-align: center; position: relative; }
+.card-label { font-size: 0.85rem; color: #94a3b8; text-transform: uppercase; margin-bottom: 15px; }
+.chart-wrapper { position: relative; display: flex; justify-content: center; align-items: center; }
+.chart-center-text { position: absolute; display: flex; flex-direction: column; align-items: center; }
+.chart-center-text .percentage { font-size: 1.5rem; font-weight: 700; color: #fff; }
+.big-number-display .count { font-size: 4rem; font-weight: 800; color: #22c55e; line-height: 1; }
+.btn-view-history { background: #FFD700; color: #000; padding: 10px; border-radius: 12px; width: 100%; border: none; font-weight: 700; cursor: pointer; margin-top: 15px; }
+
+.recent-scroll-row { display: flex; gap: 20px; overflow-x: auto; padding: 10px 5px 20px 5px; }
+.detection-card { min-width: 220px; background: rgba(30, 41, 59, 0.5); backdrop-filter: blur(10px); border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.05); overflow: hidden; }
+.detection-image-box { position: relative; height: 140px; }
+.detection-image-box img { width: 100%; height: 100%; object-fit: cover; }
+.confidence-badge { position: absolute; top: 10px; right: 10px; background: #22c55e; color: white; padding: 4px 10px; border-radius: 8px; font-size: 0.75rem; font-weight: bold; }
+.detection-info { padding: 15px; }
+.detection-info h4 { margin: 0; color: #FFD700; font-size: 1rem; }
+
+.glass-card-full { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 24px; padding: 40px; width: 100%; margin-bottom: 40px; }
+.gold-title-center { text-align: center; color: #FFD700; font-size: 2rem; margin-bottom: 40px; }
+.disease-info-card { display: flex; gap: 40px; align-items: center; margin-bottom: 20px; }
+.disease-info-card.flipped { flex-direction: row-reverse; } 
+.disease-visuals { flex: 1; display: flex; flex-direction: column; gap: 12px; }
+.main-feat-img { width: 100%; height: 250px; object-fit: cover; border-radius: 20px; }
+.thumb-row { display: flex; gap: 12px; }
+.thumb-row img { width: calc(50% - 6px); height: 100px; object-fit: cover; border-radius: 12px; }
+.disease-details { flex: 1; text-align: left; }
+.category-tag { background: rgba(255, 215, 0, 0.15); color: #FFD700; padding: 4px 12px; border-radius: 8px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; margin-bottom: 12px; display: inline-block; }
+.gold-sub-text { color: #FFD700; font-size: 1.4rem; margin-bottom: 10px; }
+.description-text { color: #cbd5e1; font-size: 0.95rem; line-height: 1.6; }
+.symptom-list { margin-top: 15px; padding-left: 20px; color: #94a3b8; font-size: 0.9rem; }
+.divider-line { height: 1px; background: rgba(255, 255, 255, 0.1); margin: 40px 0; }
